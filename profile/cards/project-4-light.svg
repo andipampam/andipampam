@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="629" height="219" rx="14" fill="#f2f7ff" stroke="#cedef2"/>
+<rect x="566" y="26" width="13" height="13" rx="3" fill="#0847a2" stroke="none" style="animation:p 13s 0.00s infinite"/>
+<rect x="566" y="43" width="13" height="13" rx="3" fill="#bcd9ff" stroke="none" style="animation:p 13s 0.05s infinite"/>
+<rect x="583" y="26" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none" style="animation:p 13s 0.04s infinite"/>
+<rect x="583" y="43" width="13" height="13" rx="3" fill="#bcd9ff" stroke="none" style="animation:p 13s 0.10s infinite"/>
+<text x="30" y="52" fill="#0b1931" font-size="26" font-weight="700" text-anchor="start">Card Banking</text>
+<text x="30" y="90" fill="#516788" font-size="16" font-weight="400" text-anchor="start">A mobile banking prototype for managing accounts</text>
+<text x="30" y="114" fill="#516788" font-size="16" font-weight="400" text-anchor="start">across multiple banks in one app.</text>
+<rect x="30" y="152" width="12" height="12" rx="3" fill="#146ade" stroke="none"/>
+<text x="50" y="164" fill="#0b1931" font-size="15" font-weight="400" text-anchor="start">Dart</text>
+<rect x="30" y="182" width="78" height="26" rx="6" fill="#e1ecfa" stroke="#cedef2"/>
+<text x="41" y="200" fill="#0b1931" font-size="13" font-weight="400" text-anchor="start">Flutter</text>
+<rect x="118" y="182" width="54" height="26" rx="6" fill="#e1ecfa" stroke="#cedef2"/>
+<text x="129" y="200" fill="#0b1931" font-size="13" font-weight="400" text-anchor="start">Dart</text>
+<text x="600" y="201" fill="#146ade" font-size="14" font-weight="700" text-anchor="end">view repo &gt;</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="356" viewBox="0 0 1280 356" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="1279" height="355" rx="14" fill="#080f1b" stroke="#192a42"/>
+<rect x="34" y="26" width="12" height="12" rx="3" fill="#0c3369" stroke="none"/>
+<rect x="54" y="26" width="12" height="12" rx="3" fill="#105ab4" stroke="none"/>
+<rect x="74" y="26" width="12" height="12" rx="3" fill="#2385ff" stroke="none"/>
+<text x="116" y="38" fill="#94a8c5" font-size="16" font-weight="400" text-anchor="start">~/andipampam $ git log --graph</text>
+<rect x="58" y="130" width="4" height="61" rx="3" fill="#105ab4" stroke="none"/>
+<rect x="52" y="116" width="16" height="16" rx="4" fill="#2385ff" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<text x="96" y="130" fill="#2385ff" font-size="18" font-weight="700" text-anchor="start">ff69b65</text>
+<rect x="188" y="112" width="141" height="26" rx="6" fill="#0c3369" stroke="none"/>
+<text x="197" y="130" fill="#edf6ff" font-size="14" font-weight="700" text-anchor="start">(HEAD -&gt; main)</text>
+<text x="345" y="130" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start">classifying eye diseases with MobileNetV2 and EfficientNet-B0</text>
+<text x="1240" y="130" fill="#94a8c5" font-size="15" font-weight="400" text-anchor="end">Dec 2026</text>
+<rect x="58" y="192" width="4" height="61" rx="3" fill="#105ab4" stroke="none"/>
+<rect x="52" y="178" width="16" height="16" rx="4" fill="#105ab4" stroke="none" style="animation:p 13s 0.95s infinite"/>
+<text x="96" y="192" fill="#2385ff" font-size="18" font-weight="700" text-anchor="start">d35f7c9</text>
+<text x="188" y="192" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start">building the RRI dashboard in Python</text>
+<text x="1240" y="192" fill="#94a8c5" font-size="15" font-weight="400" text-anchor="end">Sep 2026</text>
+<rect x="58" y="254" width="4" height="61" rx="3" fill="#105ab4" stroke="none"/>
+<rect x="52" y="240" width="16" height="16" rx="4" fill="#105ab4" stroke="none" style="animation:p 13s 1.50s infinite"/>
+<text x="96" y="254" fill="#2385ff" font-size="18" font-weight="700" text-anchor="start">fbc5d7c</text>
+<text x="188" y="254" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start">matching court decisions with TF-IDF and SVM</text>
+<text x="1240" y="254" fill="#94a8c5" font-size="15" font-weight="400" text-anchor="end">Jun 2026</text>
+<rect x="52" y="302" width="16" height="16" rx="4" fill="#105ab4" stroke="none" style="animation:p 13s 2.05s infinite"/>
+<text x="96" y="316" fill="#2385ff" font-size="18" font-weight="700" text-anchor="start">a9cc7ad</text>
+<text x="188" y="316" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start">prototyping a multi-bank app with Flutter</text>
+<text x="1240" y="316" fill="#94a8c5" font-size="15" font-weight="400" text-anchor="end">Nov 2025</text>
+</svg>

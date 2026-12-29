@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="629" height="219" rx="14" fill="#080f1b" stroke="#192a42"/>
+<rect x="566" y="26" width="13" height="13" rx="3" fill="#101e33" stroke="none" style="animation:p 13s 0.00s infinite"/>
+<rect x="566" y="43" width="13" height="13" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.05s infinite"/>
+<rect x="583" y="26" width="13" height="13" rx="3" fill="#101e33" stroke="none" style="animation:p 13s 0.04s infinite"/>
+<rect x="583" y="43" width="13" height="13" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.10s infinite"/>
+<text x="30" y="52" fill="#edf6ff" font-size="26" font-weight="700" text-anchor="start">Eye Disease Classification</text>
+<text x="30" y="90" fill="#94a8c5" font-size="16" font-weight="400" text-anchor="start">Comparing MobileNetV2 and EfficientNet-B0 on eye</text>
+<text x="30" y="114" fill="#94a8c5" font-size="16" font-weight="400" text-anchor="start">images. Grad-CAM shows which regions influence each</text>
+<text x="30" y="138" fill="#94a8c5" font-size="16" font-weight="400" text-anchor="start">prediction.</text>
+<rect x="30" y="152" width="12" height="12" rx="3" fill="#2385ff" stroke="none"/>
+<text x="50" y="164" fill="#edf6ff" font-size="15" font-weight="400" text-anchor="start">Python</text>
+<rect x="30" y="182" width="110" height="26" rx="6" fill="#101e33" stroke="#192a42"/>
+<text x="41" y="200" fill="#edf6ff" font-size="13" font-weight="400" text-anchor="start">MobileNetV2</text>
+<rect x="150" y="182" width="142" height="26" rx="6" fill="#101e33" stroke="#192a42"/>
+<text x="161" y="200" fill="#edf6ff" font-size="13" font-weight="400" text-anchor="start">EfficientNet-B0</text>
+<rect x="302" y="182" width="86" height="26" rx="6" fill="#101e33" stroke="#192a42"/>
+<text x="313" y="200" fill="#edf6ff" font-size="13" font-weight="400" text-anchor="start">Grad-CAM</text>
+<text x="600" y="201" fill="#2385ff" font-size="14" font-weight="700" text-anchor="end">view repo &gt;</text>
+</svg>

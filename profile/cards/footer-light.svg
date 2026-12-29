@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="1279" height="179" rx="14" fill="#f2f7ff" stroke="#cedef2"/>
+<text x="40" y="60" fill="#0b1931" font-size="22" font-weight="700" text-anchor="start">$ git push origin main</text>
+<rect x="40" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.60s infinite"/>
+<rect x="62" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.65s infinite"/>
+<rect x="84" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.70s infinite"/>
+<rect x="106" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.75s infinite"/>
+<rect x="128" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.80s infinite"/>
+<rect x="150" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.85s infinite"/>
+<rect x="172" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 1.90s infinite"/>
+<rect x="194" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 1.95s infinite"/>
+<rect x="216" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.00s infinite"/>
+<rect x="238" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.05s infinite"/>
+<rect x="260" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.10s infinite"/>
+<rect x="282" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.15s infinite"/>
+<rect x="304" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.20s infinite"/>
+<rect x="326" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 2.25s infinite"/>
+<rect x="348" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.30s infinite"/>
+<rect x="370" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.35s infinite"/>
+<rect x="392" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.40s infinite"/>
+<rect x="414" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.45s infinite"/>
+<rect x="436" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.50s infinite"/>
+<rect x="458" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.55s infinite"/>
+<rect x="480" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 2.60s infinite"/>
+<rect x="502" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.65s infinite"/>
+<rect x="524" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.70s infinite"/>
+<rect x="546" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.75s infinite"/>
+<rect x="568" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.80s infinite"/>
+<rect x="590" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.85s infinite"/>
+<rect x="612" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 2.90s infinite"/>
+<rect x="634" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 2.95s infinite"/>
+<rect x="656" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.00s infinite"/>
+<rect x="678" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.05s infinite"/>
+<rect x="700" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.10s infinite"/>
+<rect x="722" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.15s infinite"/>
+<rect x="744" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.20s infinite"/>
+<rect x="766" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.25s infinite"/>
+<rect x="788" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 3.30s infinite"/>
+<rect x="810" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.35s infinite"/>
+<rect x="832" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.40s infinite"/>
+<rect x="854" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.45s infinite"/>
+<rect x="876" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.50s infinite"/>
+<rect x="898" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.55s infinite"/>
+<rect x="920" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.60s infinite"/>
+<rect x="942" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 3.65s infinite"/>
+<rect x="964" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.70s infinite"/>
+<rect x="986" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.75s infinite"/>
+<rect x="1008" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.80s infinite"/>
+<rect x="1030" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.85s infinite"/>
+<rect x="1052" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.90s infinite"/>
+<rect x="1074" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 3.95s infinite"/>
+<rect x="1096" y="92" width="16" height="16" rx="4" fill="#0847a2" stroke="none" style="animation:p 13s 4.00s infinite"/>
+<rect x="1118" y="92" width="16" height="16" rx="4" fill="#146ade" stroke="none" style="animation:p 13s 4.05s infinite"/>
+<text x="1240" y="126" fill="#516788" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<text x="40" y="154" fill="#146ade" font-size="20" font-weight="700" text-anchor="start">✓  Everything up-to-date</text>
+</svg>

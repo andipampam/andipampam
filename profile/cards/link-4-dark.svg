@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="100" viewBox="0 0 240 100" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="239" height="99" rx="14" fill="#080f1b" stroke="#192a42"/>
+<rect x="18" y="24" width="52" height="52" rx="10" fill="#101e33" stroke="none"/>
+<path transform="translate(28 34) scale(1.3333333333333333)" fill="#2385ff" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/>
+<rect x="194" y="14" width="8" height="8" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.00s infinite"/>
+<rect x="194" y="26" width="8" height="8" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.05s infinite"/>
+<rect x="206" y="14" width="8" height="8" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.04s infinite"/>
+<rect x="206" y="26" width="8" height="8" rx="3" fill="#68bbff" stroke="none" style="animation:p 13s 0.10s infinite"/>
+<rect x="218" y="14" width="8" height="8" rx="3" fill="#101e33" stroke="none" style="animation:p 13s 0.09s infinite"/>
+<rect x="218" y="26" width="8" height="8" rx="3" fill="#101e33" stroke="none" style="animation:p 13s 0.14s infinite"/>
+<text x="84" y="50" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="start">Mobile</text>
+<text x="84" y="72" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Flutter apps</text>
+</svg>

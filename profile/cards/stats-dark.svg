@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="330" viewBox="0 0 630 330" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="629" height="329" rx="14" fill="#080f1b" stroke="#192a42"/>
+<text x="30" y="42" fill="#edf6ff" font-size="20" font-weight="700" text-anchor="start">stats</text>
+<rect x="65" y="245" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.00s infinite"/>
+<rect x="65" y="228" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.06s infinite"/>
+<rect x="65" y="211" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.12s infinite"/>
+<rect x="65" y="194" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.18s infinite"/>
+<rect x="65" y="177" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="65" y="160" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.30s infinite"/>
+<rect x="65" y="143" width="44" height="14" rx="3" fill="#68bbff" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="65" y="126" width="44" height="14" rx="3" fill="#68bbff" stroke="none" style="animation:p 13s 0.42s infinite"/>
+<text x="87" y="116" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="middle">15</text>
+<text x="87" y="290" fill="#94a8c5" font-size="14" font-weight="400" text-anchor="middle">commits</text>
+<rect x="179" y="245" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.18s infinite"/>
+<rect x="179" y="228" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="179" y="211" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.30s infinite"/>
+<rect x="179" y="194" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="179" y="177" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.42s infinite"/>
+<rect x="179" y="160" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<text x="201" y="150" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="middle">7</text>
+<text x="201" y="290" fill="#94a8c5" font-size="14" font-weight="400" text-anchor="middle">active days</text>
+<text x="315" y="252" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="315" y="290" fill="#94a8c5" font-size="14" font-weight="400" text-anchor="middle">stars</text>
+<rect x="407" y="245" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.54s infinite"/>
+<rect x="407" y="228" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="407" y="211" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.66s infinite"/>
+<rect x="407" y="194" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="407" y="177" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.78s infinite"/>
+<rect x="407" y="160" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="407" y="143" width="44" height="14" rx="3" fill="#68bbff" stroke="none" style="animation:p 13s 0.90s infinite"/>
+<rect x="407" y="126" width="44" height="14" rx="3" fill="#68bbff" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<text x="429" y="116" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="middle">15</text>
+<text x="429" y="290" fill="#94a8c5" font-size="14" font-weight="400" text-anchor="middle">languages</text>
+<rect x="521" y="245" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="521" y="228" width="44" height="14" rx="3" fill="#0c3369" stroke="none" style="animation:p 13s 0.78s infinite"/>
+<rect x="521" y="211" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="521" y="194" width="44" height="14" rx="3" fill="#105ab4" stroke="none" style="animation:p 13s 0.90s infinite"/>
+<rect x="521" y="177" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="521" y="160" width="44" height="14" rx="3" fill="#2385ff" stroke="none" style="animation:p 13s 1.02s infinite"/>
+<text x="543" y="150" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="middle">6</text>
+<text x="543" y="290" fill="#94a8c5" font-size="14" font-weight="400" text-anchor="middle">repos</text>
+</svg>

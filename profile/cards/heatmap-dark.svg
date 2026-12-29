@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="372" viewBox="0 0 1280 372" font-family="JetBrains Mono, Menlo, monospace"><style>@keyframes p{0%{opacity:0;transform:scale(.25)}3%,100%{opacity:1;transform:scale(1)}}rect{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:reduce){rect{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="1279" height="371" rx="14" fill="#080f1b" stroke="#192a42"/>
+<text x="40" y="50" fill="#edf6ff" font-size="20" font-weight="700" text-anchor="start">week</text>
+<text x="108" y="50" fill="#94a8c5" font-size="15" font-weight="400" text-anchor="start">when I commit, UTC time</text>
+<text x="40" y="111" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Mon</text>
+<text x="88" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">12am</text>
+<rect x="88" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.00s infinite"/>
+<rect x="122" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.04s infinite"/>
+<rect x="156" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.08s infinite"/>
+<text x="190" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">3am</text>
+<rect x="190" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.12s infinite"/>
+<rect x="224" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.16s infinite"/>
+<rect x="258" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.20s infinite"/>
+<text x="292" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">6am</text>
+<rect x="292" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="326" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.28s infinite"/>
+<rect x="360" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.32s infinite"/>
+<text x="394" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">9am</text>
+<rect x="394" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="428" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="462" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<text x="496" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">12pm</text>
+<rect x="496" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="530" y="92" width="28" height="28" rx="5" fill="#68bbff" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="564" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<text x="598" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">3pm</text>
+<rect x="598" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="632" y="92" width="28" height="28" rx="5" fill="#68bbff" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="666" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<text x="700" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">6pm</text>
+<rect x="700" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="734" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="768" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<text x="802" y="80" fill="#94a8c5" font-size="12" font-weight="400" text-anchor="start">9pm</text>
+<rect x="802" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="836" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="870" y="92" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<text x="40" y="145" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Tue</text>
+<rect x="88" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.08s infinite"/>
+<rect x="122" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.12s infinite"/>
+<rect x="156" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.16s infinite"/>
+<rect x="190" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.20s infinite"/>
+<rect x="224" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="258" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.28s infinite"/>
+<rect x="292" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.32s infinite"/>
+<rect x="326" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="360" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="394" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<rect x="428" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="462" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="496" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="530" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="564" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="598" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="632" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="666" y="126" width="28" height="28" rx="5" fill="#2385ff" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="700" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="734" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="768" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="802" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="836" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="870" y="126" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<text x="40" y="179" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Wed</text>
+<rect x="88" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.16s infinite"/>
+<rect x="122" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.20s infinite"/>
+<rect x="156" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="190" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.28s infinite"/>
+<rect x="224" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.32s infinite"/>
+<rect x="258" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="292" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="326" y="160" width="28" height="28" rx="5" fill="#0c3369" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<rect x="360" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="394" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="428" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="462" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="496" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="530" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="564" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="598" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="632" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="666" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="700" y="160" width="28" height="28" rx="5" fill="#0c3369" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="734" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="768" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="802" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<rect x="836" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.04s infinite"/>
+<rect x="870" y="160" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.08s infinite"/>
+<text x="40" y="213" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Thu</text>
+<rect x="88" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.24s infinite"/>
+<rect x="122" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.28s infinite"/>
+<rect x="156" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.32s infinite"/>
+<rect x="190" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="224" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="258" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<rect x="292" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="326" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="360" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="394" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="428" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="462" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="496" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="530" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="564" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="598" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="632" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="666" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="700" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="734" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<rect x="768" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.04s infinite"/>
+<rect x="802" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.08s infinite"/>
+<rect x="836" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.12s infinite"/>
+<rect x="870" y="194" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.16s infinite"/>
+<text x="40" y="247" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Fri</text>
+<rect x="88" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.32s infinite"/>
+<rect x="122" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.36s infinite"/>
+<rect x="156" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="190" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<rect x="224" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="258" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="292" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="326" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="360" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="394" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="428" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="462" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="496" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="530" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="564" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="598" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="632" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="666" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<rect x="700" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.04s infinite"/>
+<rect x="734" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.08s infinite"/>
+<rect x="768" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.12s infinite"/>
+<rect x="802" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.16s infinite"/>
+<rect x="836" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.20s infinite"/>
+<rect x="870" y="228" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.24s infinite"/>
+<text x="40" y="281" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Sat</text>
+<rect x="88" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.40s infinite"/>
+<rect x="122" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.44s infinite"/>
+<rect x="156" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="190" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="224" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="258" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="292" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="326" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="360" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="394" y="262" width="28" height="28" rx="5" fill="#0c3369" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="428" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="462" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="496" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="530" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="564" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="598" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<rect x="632" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.04s infinite"/>
+<rect x="666" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.08s infinite"/>
+<rect x="700" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.12s infinite"/>
+<rect x="734" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.16s infinite"/>
+<rect x="768" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.20s infinite"/>
+<rect x="802" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.24s infinite"/>
+<rect x="836" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.28s infinite"/>
+<rect x="870" y="262" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.32s infinite"/>
+<text x="40" y="315" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">Sun</text>
+<rect x="88" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.48s infinite"/>
+<rect x="122" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.52s infinite"/>
+<rect x="156" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.56s infinite"/>
+<rect x="190" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.60s infinite"/>
+<rect x="224" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.64s infinite"/>
+<rect x="258" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.68s infinite"/>
+<rect x="292" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.72s infinite"/>
+<rect x="326" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.76s infinite"/>
+<rect x="360" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.80s infinite"/>
+<rect x="394" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.84s infinite"/>
+<rect x="428" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.88s infinite"/>
+<rect x="462" y="296" width="28" height="28" rx="5" fill="#0c3369" stroke="none" style="animation:p 13s 0.92s infinite"/>
+<rect x="496" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 0.96s infinite"/>
+<rect x="530" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.00s infinite"/>
+<rect x="564" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.04s infinite"/>
+<rect x="598" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.08s infinite"/>
+<rect x="632" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.12s infinite"/>
+<rect x="666" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.16s infinite"/>
+<rect x="700" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.20s infinite"/>
+<rect x="734" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.24s infinite"/>
+<rect x="768" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.28s infinite"/>
+<rect x="802" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.32s infinite"/>
+<rect x="836" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.36s infinite"/>
+<rect x="870" y="296" width="28" height="28" rx="5" fill="#101e33" stroke="none" style="animation:p 13s 1.40s infinite"/>
+<text x="960" y="104" fill="#edf6ff" font-size="34" font-weight="700" text-anchor="start">4 PM</text>
+<text x="960" y="128" fill="#edf6ff" font-size="15" font-weight="400" text-anchor="start">busiest hour</text>
+<text x="960" y="148" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">4 commits</text>
+<text x="960" y="190" fill="#edf6ff" font-size="34" font-weight="700" text-anchor="start">Monday</text>
+<text x="960" y="214" fill="#edf6ff" font-size="15" font-weight="400" text-anchor="start">busiest day</text>
+<text x="960" y="234" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">8 commits</text>
+<text x="960" y="276" fill="#2385ff" font-size="34" font-weight="700" text-anchor="start">0%</text>
+<text x="960" y="300" fill="#edf6ff" font-size="15" font-weight="400" text-anchor="start">of commits at night</text>
+<text x="960" y="320" fill="#94a8c5" font-size="13" font-weight="400" text-anchor="start">10 PM to 5 AM</text>
+</svg>
