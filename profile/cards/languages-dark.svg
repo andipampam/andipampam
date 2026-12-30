@@ -93,7 +93,7 @@
 <rect x="246" y="258" width="20" height="20" rx="4" fill="#68bbff" stroke="none" style="animation:p 13s 1.78s infinite"/>
 <rect x="318" y="74" width="16" height="16" rx="4" fill="#68bbff" stroke="none"/>
 <text x="346" y="88" fill="#edf6ff" font-size="17" font-weight="400" text-anchor="start">Jupyter Notebook</text>
-<text x="600" y="88" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="end">90.1%</text>
+<text x="600" y="88" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="end">89.7%</text>
 <rect x="30" y="282" width="20" height="20" rx="4" fill="#2385ff" stroke="none" style="animation:p 13s 1.80s infinite"/>
 <rect x="54" y="282" width="20" height="20" rx="4" fill="#2385ff" stroke="none" style="animation:p 13s 1.82s infinite"/>
 <rect x="78" y="282" width="20" height="20" rx="4" fill="#2385ff" stroke="none" style="animation:p 13s 1.84s infinite"/>
@@ -104,7 +104,7 @@
 <rect x="126" y="282" width="20" height="20" rx="4" fill="#105ab4" stroke="none" style="animation:p 13s 1.88s infinite"/>
 <rect x="318" y="146" width="16" height="16" rx="4" fill="#105ab4" stroke="none"/>
 <text x="346" y="160" fill="#edf6ff" font-size="17" font-weight="400" text-anchor="start">Python</text>
-<text x="600" y="160" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="end">2.0%</text>
+<text x="600" y="160" fill="#edf6ff" font-size="17" font-weight="700" text-anchor="end">2.5%</text>
 <rect x="150" y="282" width="20" height="20" rx="4" fill="#0c3369" stroke="none" style="animation:p 13s 1.90s infinite"/>
 <rect x="174" y="282" width="20" height="20" rx="4" fill="#0c3369" stroke="none" style="animation:p 13s 1.92s infinite"/>
 <rect x="318" y="182" width="16" height="16" rx="4" fill="#0c3369" stroke="none"/>
