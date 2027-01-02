@@ -383,6 +383,7 @@
 <rect x="820" y="145" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none" style="animation:p 13s 1.56s infinite"/>
 <rect x="820" y="160" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none" style="animation:p 13s 1.56s infinite"/>
 <rect x="820" y="175" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none" style="animation:p 13s 1.56s infinite"/>
+<rect x="820" y="190" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none" style="animation:p 13s 1.56s infinite"/>
 <text x="40" y="243" fill="#516788" font-size="12" font-weight="400" text-anchor="start">Less</text>
 <rect x="80" y="233" width="13" height="13" rx="3" fill="#e1ecfa" stroke="none"/>
 <rect x="98" y="233" width="13" height="13" rx="3" fill="#bcd9ff" stroke="none"/>
@@ -394,7 +395,7 @@
 <text x="334" y="243" fill="#516788" font-size="12" font-weight="400" text-anchor="start">longest streak: 2 days</text>
 <text x="920" y="104" fill="#0b1931" font-size="34" font-weight="700" text-anchor="start">18</text>
 <text x="920" y="128" fill="#0b1931" font-size="15" font-weight="400" text-anchor="start">contributions in the last year</text>
-<text x="920" y="148" fill="#516788" font-size="13" font-weight="400" text-anchor="start">Dec 28, 2025 - Jan 01, 2027</text>
+<text x="920" y="148" fill="#516788" font-size="13" font-weight="400" text-anchor="start">Dec 28, 2025 - Jan 02, 2027</text>
 <text x="920" y="190" fill="#0b1931" font-size="34" font-weight="700" text-anchor="start">0 days</text>
 <text x="920" y="214" fill="#0b1931" font-size="15" font-weight="400" text-anchor="start">current streak</text>
 <text x="920" y="234" fill="#516788" font-size="13" font-weight="400" text-anchor="start">start one today</text>

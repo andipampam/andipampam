@@ -370,6 +370,7 @@
 <rect x="848" y="80" width="11" height="11" rx="2" fill="#101e33" stroke="none"/>
 <rect x="848" y="96" width="11" height="11" rx="2" fill="#101e33" stroke="none"/>
 <rect x="848" y="112" width="11" height="11" rx="2" fill="#101e33" stroke="none"/>
+<rect x="848" y="128" width="11" height="11" rx="2" fill="#101e33" stroke="none"/>
 <rect x="416" y="128" width="11" height="11" rx="2" fill="#101e33"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.40506;0.99;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect>
 <rect x="592" y="64" width="11" height="11" rx="2" fill="#101e33"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.59494;0.99;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect>
 <rect x="592" y="80" width="11" height="11" rx="2" fill="#101e33"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.58228;0.99;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect>
